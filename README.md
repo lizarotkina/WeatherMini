@@ -17,7 +17,7 @@ Mini weather app: enter a city → get current temperature and wind speed.
 5. Shows the result in a card; errors are displayed with a "Retry" button.
 
 ## Screenshot
-![WeatherMini](screenshot.png)
+![WeatherMini]()
 
 ## How to run
 1. Clone the repository
